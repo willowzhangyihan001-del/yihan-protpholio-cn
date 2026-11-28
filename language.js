@@ -115,6 +115,19 @@
  document.body.id='portfolio-language-content';
  document.body.append(button);
  document.body.classList.toggle('has-theme-control',!!document.querySelector('.theme'));
+ // Netlify's injected footer badge otherwise covers both fixed controls.
+ let observedBadge=null;
+ const badgeResize=new ResizeObserver(()=>syncBadge());
+ const syncBadge=()=>{
+  const badge=document.querySelector('#nl-badge-frame');
+  document.body.classList.toggle('has-netlify-badge',!!badge);
+  if(badge){
+   document.body.style.setProperty('--hosting-badge-height',`${badge.getBoundingClientRect().height}px`);
+   if(badge!==observedBadge){badgeResize.disconnect();badgeResize.observe(badge);observedBadge=badge;}
+  }else{badgeResize.disconnect();observedBadge=null;}
+ };
+ new MutationObserver(syncBadge).observe(document.body,{childList:true});
+ syncBadge();
  let language='zh-CN';
  try{const saved=localStorage.getItem('portfolio-language');if(saved==='en'||saved==='zh-CN')language=saved;}catch{}
  const syncThemeLabel=()=>{
