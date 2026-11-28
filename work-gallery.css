@@ -1,12 +1,13 @@
 @font-face{font-family:Caveat;src:url('assets/fonts/caveat-variable.ttf') format('truetype');font-weight:400 700;font-display:swap}
 
 .work-gallery{position:relative;min-height:100svh;padding:0;background:var(--bg);color:var(--ink);scroll-margin-top:-65px;overflow:hidden}
-.hanging-stage{width:min(100%,1360px);margin:0 auto;padding:clamp(48px,5vw,80px) clamp(24px,4vw,64px) clamp(80px,7vw,112px)}
+.hanging-stage{--gallery-gutter:clamp(24px,4vw,80px);width:100%;margin:0;padding:clamp(48px,5vw,80px) var(--gallery-gutter) clamp(80px,7vw,112px)}
 .work-title-wrap{margin:0 0 clamp(28px,3vw,44px);pointer-events:none}
 .work-title{margin:0;font-family:Caveat,'Segoe Print',cursive;font-size:clamp(36px,3.2vw,46px);font-weight:500;line-height:1.1;letter-spacing:normal}
 .hanging-projects{display:grid;gap:clamp(64px,7vw,104px)}
 .project-row{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(48px,7vw,104px);align-items:start;padding-top:48px}
 .work-rope,.card-rope{position:absolute;left:0;top:0;width:100%;height:100px;overflow:visible;fill:none;stroke:currentColor;stroke-width:4.4;stroke-linecap:round;pointer-events:none}
+.work-rope{left:calc(-1 * var(--gallery-gutter));width:calc(100% + 2 * var(--gallery-gutter))}
 .rope-trace{stroke-width:1.1;opacity:.35}
 .card-rope{display:none}
 .hanging-card{position:relative;display:block;min-width:0;width:100%;z-index:1;outline-offset:12px}
@@ -44,21 +45,21 @@
  100%{opacity:1;translate:0 0;rotate:0deg}
 }
 @media(max-width:900px){
- .hanging-stage{padding-inline:clamp(28px,5vw,44px)}
+ .hanging-stage{--gallery-gutter:clamp(28px,5vw,44px);padding-inline:var(--gallery-gutter)}
  .project-row{column-gap:40px}
  .card-hanger{height:clamp(64px,10vw,88px);width:36%}
  .hanging-title{font-size:clamp(27px,3.7vw,34px);margin-top:18px}
  .hanging-projects{gap:64px}
 }
 @media(max-width:600px){
- .hanging-stage{padding:40px clamp(24px,6vw,36px) 80px}
+ .hanging-stage{--gallery-gutter:clamp(24px,6vw,36px);padding:40px var(--gallery-gutter) 80px}
  .work-title-wrap{margin-bottom:24px}
  .hanging-projects{gap:56px}
  .project-row{grid-template-columns:minmax(0,1fr);gap:56px;padding-top:0}
  .work-rope{display:none}
  .hanging-card{width:min(100%,440px);padding-top:48px;margin-inline:auto}
  .project-row>.hanging-card:last-child{margin-top:0}
- .card-rope{display:block;left:-12px;top:14px;width:calc(100% + 24px);height:90px;stroke-width:4.4}
+ .card-rope{display:block;left:calc((100vw - 100%) / -2);top:14px;width:100vw;height:90px;stroke-width:4.4}
  .card-rope .rope-trace{stroke-width:1.1}
  .card-hanger{width:36%;height:clamp(68px,20vw,100px)}
  .hanging-title{font-size:30px;margin-top:18px}
