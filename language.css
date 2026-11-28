@@ -1,3 +1,4 @@
+@import url('assets/fonts/notes/notes.css');
 /* Same quiet, handwritten treatment as the sun / moon control. */
 .language-toggle{position:fixed;right:max(22px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;justify-content:center;gap:7px;min-width:82px;min-height:44px;padding:6px 8px;border:0;border-radius:0;box-shadow:none;background:var(--bg,#fff);color:var(--ink,#171717);font:500 17px/1.2 Outfit,'Segoe UI','Microsoft YaHei',sans-serif;cursor:pointer;touch-action:manipulation;}
 .has-theme-control .language-toggle{right:max(104px,calc(env(safe-area-inset-right) + 84px));background:transparent;}
@@ -6,6 +7,7 @@
 .language-slash{opacity:.5;font-size:22px;font-weight:400;transform:rotate(8deg);}
 .language-toggle:hover [data-language]{opacity:1;}
 .language-toggle:focus-visible{outline:1.5px dashed currentColor;outline-offset:3px;border-radius:5px;}
+html[lang="zh-CN"] .about :is(.about-kicker,.about-statement>p,.resume-nav>a,.interest-list li),html[lang="zh-CN"] .home-label{font-family:Caveat,'Portfolio Notes',sans-serif;}
 html[lang="zh-CN"] .resume-entry-heading h4{flex:1;min-width:0;}
 html[lang="zh-CN"] .resume-entry-heading .resume-date{flex-shrink:0;}
 body.project-open>.language-toggle{display:none;}

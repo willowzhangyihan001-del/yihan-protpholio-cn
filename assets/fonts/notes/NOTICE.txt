@@ -1,0 +1,5 @@
+Portfolio Notes is a web-only subset derived from Xiaolai SC (小赖字体).
+Source: https://github.com/lxgw/kose-font
+Web source: cn-fontsource-xiaolai-sc-regular 1.0.2
+License: SIL Open Font License 1.1; see OFL.txt.
+The subset family was renamed Portfolio Notes. Original copyright and license metadata are retained.
