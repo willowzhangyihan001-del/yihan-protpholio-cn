@@ -7,6 +7,8 @@
 .language-slash{opacity:.5;font-size:22px;font-weight:400;transform:rotate(8deg);}
 .language-toggle:hover [data-language]{opacity:1;}
 .language-toggle:focus-visible{outline:1.5px dashed currentColor;outline-offset:3px;border-radius:5px;}
+/* Match the original site's English statement exactly; retain its responsive size. */
+.about .about-statement>h3[data-no-translate]{font-family:Outfit,sans-serif;font-weight:500;font-style:normal;letter-spacing:-.025em;}
 html[lang="zh-CN"] .resume-entry-heading h4{flex:1;min-width:0;}
 html[lang="zh-CN"] .resume-entry-heading .resume-date{flex-shrink:0;}
 body.project-open>.language-toggle{display:none;}
