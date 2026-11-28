@@ -7,7 +7,6 @@
 .language-slash{opacity:.5;font-size:22px;font-weight:400;transform:rotate(8deg);}
 .language-toggle:hover [data-language]{opacity:1;}
 .language-toggle:focus-visible{outline:1.5px dashed currentColor;outline-offset:3px;border-radius:5px;}
-html[lang="zh-CN"] .about :is(.about-kicker,.about-statement>p,.resume-nav>a,.interest-list li),html[lang="zh-CN"] .home-label{font-family:Caveat,'Portfolio Notes',sans-serif;}
 html[lang="zh-CN"] .resume-entry-heading h4{flex:1;min-width:0;}
 html[lang="zh-CN"] .resume-entry-heading .resume-date{flex-shrink:0;}
 body.project-open>.language-toggle{display:none;}

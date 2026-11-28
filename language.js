@@ -128,6 +128,24 @@
  };
  new MutationObserver(syncBadge).observe(document.body,{childList:true});
  syncBadge();
+ // Prepend a CJK-only webfont to each Chinese text element. Its unicode ranges
+ // leave Latin letters and numbers in their existing fonts, including mixed text.
+ const originalFontStyles=new Map();
+ const applyChineseFont=()=>{
+  for(const [element,original] of originalFontStyles)element.style.fontFamily=original;
+  const elements=new Set();
+  const textWalker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  while(textWalker.nextNode()){
+   const node=textWalker.currentNode;
+   if(/\p{Script=Han}/u.test(node.nodeValue)&&!node.parentElement.closest('script,style,svg'))elements.add(node.parentElement);
+  }
+  // Snapshot inherited font stacks before changing any parent element.
+  const fonts=[...elements].map(element=>({element,family:getComputedStyle(element).fontFamily}));
+  for(const {element,family} of fonts){
+   if(!originalFontStyles.has(element))originalFontStyles.set(element,element.style.fontFamily);
+   element.style.fontFamily=`'Portfolio Notes',${family}`;
+  }
+ };
  let language='zh-CN';
  try{const saved=localStorage.getItem('portfolio-language');if(saved==='en'||saved==='zh-CN')language=saved;}catch{}
  const syncThemeLabel=()=>{
@@ -146,6 +164,7 @@
   button.setAttribute('aria-label',chinese?'Switch to English':'切换为中文');
   button.title=chinese?'切换为英文':'Switch to Chinese';
   syncThemeLabel();
+  applyChineseFont();
   window.dispatchEvent(new CustomEvent('portfolio:languagechange',{detail:{language}}));
  };
  button.addEventListener('click',()=>{
