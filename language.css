@@ -6,16 +6,8 @@
 .language-slash{opacity:.5;font-size:22px;font-weight:400;transform:rotate(8deg);}
 .language-toggle:hover [data-language]{opacity:1;}
 .language-toggle:focus-visible{outline:1.5px dashed currentColor;outline-offset:3px;border-radius:5px;}
-html[lang="zh-CN"] body{font-family:Outfit,'PingFang SC','Microsoft YaHei',sans-serif;}
-html[lang="zh-CN"] .scribble,html[lang="zh-CN"] .resume-nav-text,html[lang="zh-CN"] .home-label{font-family:Caveat,'KaiTi','STKaiti','Microsoft YaHei',sans-serif;}
-html[lang="zh-CN"] .about-statement h3{line-height:1.45;letter-spacing:.015em;font-family:'Microsoft YaHei',sans-serif;font-weight:600;}
-html[lang="zh-CN"] .resume-section-heading h3,html[lang="zh-CN"] .work-title{line-height:1.35;letter-spacing:.02em;font-family:'Microsoft YaHei',sans-serif;}
-html[lang="zh-CN"] .resume-entry h4{line-height:1.6;word-break:normal;overflow-wrap:anywhere;}
 html[lang="zh-CN"] .resume-entry-heading h4{flex:1;min-width:0;}
 html[lang="zh-CN"] .resume-entry-heading .resume-date{flex-shrink:0;}
-html[lang="zh-CN"] .about,html[lang="zh-CN"] .about :is(p,li,h4,dt,dd){font-family:Outfit,'PingFang SC','Microsoft YaHei',sans-serif;}
-html[lang="zh-CN"] .resume-content,html[lang="zh-CN"] .about-statement p{line-height:1.9;}
-html[lang="zh-CN"] .contact-note{line-height:1.6;}
 body.project-open>.language-toggle{display:none;}
 @media(max-width:700px){.language-toggle{right:18px;bottom:max(18px,env(safe-area-inset-bottom));font-size:15px;min-width:76px}.has-theme-control .language-toggle{right:max(90px,calc(env(safe-area-inset-right) + 76px))}}
 .has-netlify-badge .language-toggle,.has-netlify-badge .theme{bottom:calc(var(--hosting-badge-height,64px) + max(20px,env(safe-area-inset-bottom)));}

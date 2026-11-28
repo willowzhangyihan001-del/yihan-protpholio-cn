@@ -2,7 +2,6 @@
 (() => {
  'use strict';
  const translations = {
-  'Yihan Zhang — Portfolio':'张艺涵 — 个人作品集',
   'Yihan Zhang — Original Resume':'张艺涵 — 原版简历',
   "Hi ~ I'm Yihan":'嗨～我是艺涵',
   "Here's my work":'看看我的作品',
@@ -95,13 +94,14 @@
  };
  const textRecords=[];const attributeRecords=[];
  const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT,{
-  acceptNode(node){return node.parentElement.closest('script,style,svg,[data-no-translate]')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}
+  acceptNode(node){return node.parentElement.closest('script,style,svg,#home,#work,#contact,[data-no-translate]')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}
  });
  while(walker.nextNode()){
   const node=walker.currentNode;const chinese=translate(node.nodeValue);
   if(chinese)textRecords.push({node,english:node.nodeValue,chinese});
  }
  document.querySelectorAll('[aria-label],[alt],[title],meta[name="description"]').forEach(node=>{
+  if(node.closest('#home,#work,#contact,[data-no-translate]'))return;
   for(const attribute of ['aria-label','alt','title','content']){
    if(!node.hasAttribute(attribute))continue;
    const english=node.getAttribute(attribute);const chinese=translate(english);
@@ -160,7 +160,7 @@
  });
  // Navigation previews may temporarily replace the document title.
  window.addEventListener('portfolio:show-work',()=>{
-  document.title=language==='zh-CN'?'张艺涵 — 个人作品集':'Yihan Zhang — Portfolio';
+  document.title='Yihan Zhang — Portfolio';
  });
  apply(language);
 })();
