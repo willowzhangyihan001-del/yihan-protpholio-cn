@@ -7,7 +7,6 @@
   "Here's my work":'看看我的作品',
   "Let's get in touch":'联系我吧',
   'My Project':'我的作品', 'About me':'关于我',
-  'Crossed Design Background + Independent Thinking':'跨学科设计背景与独立思考',
   'Studying Digital Media Art and Advertising at Renmin University of China has shaped my perspective across design, communication, and market research. I seek to understand people’s needs within social and commercial contexts, drawing on research and experimentation to make informed design decisions.':'在中国人民大学学习数字媒体艺术与广告学，让我形成了融合设计、传播与市场研究的视角。我关注社会与商业情境中人的需求，通过研究与实践，为设计决策提供依据。',
   'Education':'教育背景', 'Internship Experience':'工作与实习经历',
   'Professional Projects':'学术项目经历', 'Honors & Awards':'奖项与荣誉',
