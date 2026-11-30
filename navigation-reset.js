@@ -12,8 +12,19 @@
  const root=document.documentElement;
  const behavior=root.style.scrollBehavior;
  root.style.scrollBehavior='auto';
- const reset=()=>window.scrollTo({top:0,behavior:'instant'});
+ // A slow image can delay pageshow until the visitor is already browsing.
+ // Once they interact, their position takes priority over the refresh reset.
+ let userInteracted=false;
+ const inputEvents=['wheel','touchstart','pointerdown','keydown'];
+ const stopListening=()=>inputEvents.forEach(type=>window.removeEventListener(type,onInput,true));
+ const onInput=()=>{
+  userInteracted=true;
+  root.style.scrollBehavior=behavior;
+  stopListening();
+ };
+ inputEvents.forEach(type=>window.addEventListener(type,onInput,{capture:true,passive:true}));
+ const reset=()=>{if(!userInteracted)window.scrollTo({top:0,behavior:'instant'})};
  reset();
  window.addEventListener('DOMContentLoaded',reset,{once:true});
- window.addEventListener('pageshow',()=>{reset();root.style.scrollBehavior=behavior},{once:true});
+ window.addEventListener('pageshow',()=>{reset();root.style.scrollBehavior=behavior;stopListening()},{once:true});
 })();
