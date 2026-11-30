@@ -16,6 +16,7 @@
   'Program : Creative Communication and Advertising':'创意传播实验班',
   '( Major in Digital Media Art ; Minor in Advertising )':'（主修数字媒体艺术，辅修广告学）',
   'GPA':'平均学分绩点', 'IELTS':'雅思',
+  'Academic Performance':'学业成绩', 'English tests':'英语考试', 'English Proficiency':'英语能力', 'College English Test Band 6':'大学英语六级',
   'L 7.5':'听力 7.5', 'R 6.5':'阅读 6.5', 'W 6.0':'写作 6.0', 'S 6.5':'口语 6.5',
   'AI Agent Design, Leping Social Entrepreneur Foundation':'AI 智能体搭建 · 乐平基金会',
   'Built a community AI agent for the B Community to solve scattered community information and inefficient member connections;':'为 B Community 搭建社群 AI 智能体，旨在解决社群信息分散以及成员之间难以快速建立联系的问题；',
