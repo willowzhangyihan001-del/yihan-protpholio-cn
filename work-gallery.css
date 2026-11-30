@@ -75,3 +75,20 @@
  .work-gallery.motion-ready .card-mount{animation:none;opacity:1;translate:0 0;rotate:0deg}
  .hanging-photo,.hanging-photo img,.hanging-title{transition:none}
 }
+
+/* Size the two-row desktop gallery from available height, not screen width. */
+@media(min-width:601px){
+ .hanging-stage{height:100svh;min-height:560px;display:grid;grid-template-rows:auto minmax(0,1fr);padding-top:clamp(16px,2.4svh,32px);padding-bottom:clamp(28px,8svh,96px)}
+ .work-title-wrap{margin-bottom:8px}
+ .work-title{font-size:clamp(30px,4svh,44px)}
+ .hanging-projects{min-height:0;grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(8px,2svh,24px)}
+ .project-row{--hanger-height:clamp(28px,4.6svh,52px);--gallery-name-size:clamp(22px,3.4svh,34px);--card-overhead:calc(var(--hanger-height) + var(--gallery-name-size)*1.2 + 20px);container-type:size;min-height:0;padding-top:28px}
+ .work-rope{height:56px}
+ .hanging-card{justify-self:center;width:min(100%,34vw,calc((max(560px,100svh) - 320px)*.75),560px)}
+ .project-row>.hanging-card:last-child{margin-top:-12px}
+ .card-hanger{height:var(--hanger-height);width:34%}
+ .hanging-title{font-size:var(--gallery-name-size);margin-top:8px}
+}
+@supports(height:1cqh){
+ @media(min-width:601px){.hanging-card{width:min(100%,calc((100cqh - var(--card-overhead))*1.5),560px)}}
+}
