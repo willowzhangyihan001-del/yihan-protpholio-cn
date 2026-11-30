@@ -10,7 +10,7 @@
   'Studying Digital Media Art and Advertising at Renmin University of China has shaped my perspective across design, communication, and market research. I seek to understand people’s needs within social and commercial contexts, drawing on research and experimentation to make informed design decisions.':'在中国人民大学学习数字媒体艺术与广告学，让我形成了融合设计、传播与市场研究的视角。我关注社会与商业情境中人的需求，通过研究与实践，为设计决策提供依据。',
   'Education':'教育背景', 'Internship Experience':'工作与实习经历',
   'Professional Projects':'学术项目经历', 'Honors & Awards':'奖项与荣誉',
-  'Extracurricular Activates':'课外活动', 'Interests':'业余爱好',
+  'Extracurricular Activates':'课外活动', 'Software Skills':'软件技能', 'Jianying':'剪映',
   'Download resume':'下载简历（英文原版）',
   'Renmin University of China (RUC), Beijing, China':'中国人民大学 · 北京',
   'Program : Creative Communication and Advertising':'创意传播实验班',

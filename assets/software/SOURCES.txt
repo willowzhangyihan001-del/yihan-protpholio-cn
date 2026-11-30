@@ -1,0 +1,8 @@
+figma: https://github.com/gilbarbara/logos/blob/main/logos/figma.svg
+blender: https://github.com/gilbarbara/logos/blob/main/logos/blender.svg
+arduino: https://github.com/gilbarbara/logos/blob/main/logos/arduino.svg
+illustrator: https://github.com/gilbarbara/logos/blob/main/logos/adobe-illustrator.svg
+photoshop: https://github.com/gilbarbara/logos/blob/main/logos/adobe-photoshop.svg
+jianying: https://lf16-web-buz.capcut.com/obj/capcut-web-buz-us/pwa/512.png
+Brand marks belong to their respective owners; used to identify software skills.
+CapCut icon is used for the related Jianying editing software.
