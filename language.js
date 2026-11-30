@@ -7,7 +7,7 @@
   "Here's my work":'看看我的作品',
   "Let's get in touch":'联系我吧',
   'My Project':'我的作品', 'About me':'关于我',
-  'Studying Digital Media Art and Advertising at Renmin University of China has shaped my perspective across design, communication, and market research. I seek to understand people’s needs within social and commercial contexts, drawing on research and experimentation to make informed design decisions.':'在中国人民大学学习数字媒体艺术与广告学，让我形成了融合设计、传播与市场研究的视角。我关注社会与商业情境中人的需求，通过研究与实践，为设计决策提供依据。',
+  'Studying Digital Media Art and Advertising at Renmin University of China has shaped my perspective across design, communication, and market research. I seek to understand people’s needs within social and commercial contexts, drawing on research and experimentation to make informed design decisions.':'我来自中国人民大学创意传播实验班，数字媒体艺术与广告学的学习经历，让我形成了融合设计、传播与市场研究的视角。我关注社会与商业情境中人们的需求，也希望理解这些需求背后的经历、感受与选择。我喜欢在不同学科之间寻找思路，通过原型与测试，不断迭代设计；也会把设计放回市场中，思考谁会选择它、为什么，让设计回应真实的需求。',
   'Education':'教育背景', 'Internship Experience':'工作与实习经历',
   'Professional Projects':'学术项目经历', 'Honors & Awards':'奖项与荣誉',
   'Extracurricular Activates':'课外活动', 'Software Skills':'软件技能', 'Jianying':'剪映',
